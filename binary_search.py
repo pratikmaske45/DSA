@@ -1,20 +1,18 @@
-def binary_search(arr,target):
+def bs(arr,target):
     low = 0 
-    high = len(arr)-1
+    high = len(arr) - 1
 
     while low <= high:
-        mid = (high+low) // 2
-
+        mid = (low+high)//2
         if arr[mid] == target:
-            return mid
-        elif  arr[mid]<target:
+            return mid 
+        elif arr[mid] < target:
             low = mid + 1
         else:
-            high = mid - 1 
+            high = mid - 1
+    return -1
 
-    print("not present:")
 
 num = [5,9,17,23,25,45,59,63,71,89]
-print("The number is at",binary_search(num,99),"th index")
-    
+print(bs(num,63))
 
