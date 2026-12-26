@@ -9,7 +9,8 @@ def bubble(arr):
         if not swapped:
             break
 
-arr = [98,93,45,18,34,33]
+arr = list(map(int, input("Enter numbers separated by space: ").split()))
+
 bubble(arr)
 print("Sorted Array:",arr)
 
