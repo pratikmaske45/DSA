@@ -1,38 +1,38 @@
+# def bubble(arr):
+#     n = len(arr)
+#     for i in range(n):
+#         swapped = False
+#         for j in range(n-i-1):
+#             if arr[j] > arr[j+1]:
+#                 arr[j],arr[j+1] = arr[j+1],arr[j]
+#                 swapped = True
+#         if not swapped:
+#                 break
+
+# arr = list(map(int,input("Enter the numbers with spaces:").split()))
+# bubble(arr)
+# print(arr)
+
+
+
 def bubble(arr):
     n = len(arr)
     for i in range(n):
         swapped = False
         for j in range(n-i-1):
-            if arr[j] > arr[j+1]:
+            if arr[j]>arr[j+1]:
                 arr[j],arr[j+1] = arr[j+1],arr[j]
                 swapped = True
+
         if not swapped:
-                break
+            break
 
-arr = list(map(int,input("Enter the numbers with spaces:").split()))
+arr = list(map(int,input("Enter array with spaces:").split()))
 bubble(arr)
-print(arr)
+print("Sorted Array",arr)
 
 
-def quick(arr):
-    if len(arr)<= 1:
-        return arr 
-    pivot = arr[0]
-    left = []
-    right = []
-    for i in arr[1:]:
-        if i < pivot:
-            left.append(i)
-        else:
-            right.append(i)
-
-    return quick(left)+[pivot]+quick(right)
-
-arr = list(map(int,input("Enter the numbers with space:").split()))
-
-arr = quick(arr)
-print("Sorted Array:",arr)
-
+        
 
 
 
